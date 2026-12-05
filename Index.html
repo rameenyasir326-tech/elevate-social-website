@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elevate Social helps brands build a beautiful, consistent and engaging social media presence.">
+<title>Elevate Social — Elevate Your Brand</title>
+<style>
+:root{--beige:#f2e8d8;--cream:#fbf8f2;--maroon:#6b172b;--deep:#42101e;--ink:#2d2422;--muted:#756966;--line:#e5d8c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(251,248,242,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-family:Georgia,serif;font-size:23px;font-weight:bold;letter-spacing:2px;color:var(--maroon)}.logo span{display:block;font:10px Arial;letter-spacing:4px;color:var(--muted);margin-top:-4px}
+.links{display:flex;gap:27px;font-size:13px;color:#594c48}.links a:hover{color:var(--maroon)}.navbtn,.btn{display:inline-block;background:var(--maroon);color:white;padding:13px 21px;border-radius:3px;font-size:13px;font-weight:bold;letter-spacing:.4px;transition:.25s}.navbtn:hover,.btn:hover{background:var(--deep);transform:translateY(-2px)}
+.hero{background:var(--beige);padding:92px 0 86px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--maroon);font-weight:bold}.hero h1{font:clamp(48px,6vw,76px)/1.04 Georgia,serif;color:var(--deep);margin:18px 0}.hero h1 em{color:var(--maroon);font-weight:normal}.hero p{max-width:490px;color:#655753;font-size:16px;margin-bottom:28px}.hero-art{min-height:390px;position:relative;display:grid;place-items:center}.orb{width:310px;height:310px;border-radius:50%;background:var(--maroon);position:absolute;right:9%;top:8%;opacity:.96}.art-card{position:relative;width:270px;height:330px;background:var(--cream);padding:28px;box-shadow:0 25px 60px #4c1a2926;transform:rotate(5deg);display:flex;flex-direction:column;justify-content:space-between}.art-card .mini{font-size:10px;letter-spacing:3px;color:var(--maroon)}.art-card strong{font:42px/1.04 Georgia,serif;color:var(--deep)}.art-card small{color:var(--muted);letter-spacing:1px}.art-stamp{position:absolute;bottom:7%;left:5%;border:1px solid var(--maroon);border-radius:50%;width:105px;height:105px;display:grid;place-items:center;text-align:center;color:var(--maroon);font-size:10px;letter-spacing:2px;transform:rotate(-12deg);background:var(--beige)}
+section{padding:84px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 44px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font:clamp(34px,4vw,48px)/1.1 Georgia,serif;color:var(--deep);margin:0 0 14px}.section-head p{color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{border:1px solid var(--line);padding:28px;background:#fffdf9;min-height:205px;transition:.25s}.service:hover{transform:translateY(-5px);border-color:#b98b91;box-shadow:0 15px 35px #42101e0d}.num{color:var(--maroon);font:italic 19px Georgia}.service h3{font:23px Georgia;color:var(--deep);margin:19px 0 8px}.service p{font-size:13px;color:var(--muted);margin:0}
+.about{background:var(--deep);color:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about .eyebrow{color:#dfb8ad}.about h2{font:clamp(37px,4vw,51px)/1.1 Georgia,serif;margin:14px 0 20px}.about p{color:#e4d4d0}.about-box{background:var(--beige);color:var(--deep);padding:38px}.about-box strong{font:30px Georgia}.about-box p{color:#655753;font-size:14px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;font-size:13px}.checks span:before{content:"✦";color:#dfb8ad;margin-right:9px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work{min-height:275px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;background:var(--beige)}.work:nth-child(2){background:#ead9d5}.work:nth-child(3){background:#e8dfd1}.work:nth-child(4){background:#5b1729;color:white}.work:nth-child(5){background:#e7d7c3}.work:nth-child(6){background:#f0e5e0}.work small{letter-spacing:2px;text-transform:uppercase;font-size:10px}.work strong{font:32px/1.1 Georgia,serif;max-width:230px}.work span{font-size:11px;opacity:.75}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step{border-top:1px solid var(--line);padding-top:20px}.step b{font:italic 22px Georgia;color:var(--maroon)}.step h3{font:24px Georgia;color:var(--deep);margin:10px 0}.step p{font-size:13px;color:var(--muted)}
+.cta{background:var(--beige);text-align:center}.cta h2{font:clamp(38px,5vw,58px)/1.08 Georgia,serif;color:var(--deep);max-width:720px;margin:12px auto 18px}.cta p{color:var(--muted);margin:0 auto 27px}
+footer{background:#2d1019;color:#f8eee8;padding:45px 0 24px}.foot{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.foot .logo{color:#f3dfd1}.foot p{font-size:12px;color:#d4c0bb;max-width:300px}.footlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:#eadbd6}.copyright{border-top:1px solid #5a3a42;margin-top:30px;padding-top:18px;font-size:11px;color:#bda8a4}
+@media(max-width:760px){.links{display:none}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:28px}.hero-art{min-height:330px}.orb{width:255px;height:255px;right:13%}.art-card{width:225px;height:280px}.art-card strong{font-size:35px}.services,.portfolio-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr;gap:20px}.foot{flex-direction:column}}
+@media(max-width:480px){.services,.portfolio-grid{grid-template-columns:1fr}.navbtn{padding:10px 13px;font-size:11px}.logo{font-size:19px}.hero h1{font-size:49px}.hero-art{min-height:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">ELEVATE SOCIAL<span>CREATIVE • STRATEGY • GROWTH</span></a>
+<div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#process">Our Process</a></div>
+<a class="navbtn" href="#contact">LET'S TALK</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Your social presence, reimagined</div><h1>Make your brand <em>impossible</em> to ignore.</h1><p>We turn your ideas into thoughtful content and a consistent social presence that helps your business stand out.</p><a class="btn" href="#services">EXPLORE OUR SERVICES</a></div>
+<div class="hero-art"><div class="orb"></div><div class="art-card"><div class="mini">ELEVATE / YOUR BRAND</div><strong>Good brands deserve great stories.</strong><small>STRATEGY • CONTENT • COMMUNITY</small></div><div class="art-stamp">CREATE<br>CONNECT<br>GROW</div></div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+<div><div class="eyebrow">A little about us</div><h2>We make social media work harder for your brand.</h2><p>Elevate Social is a creative social media management studio focused on helping businesses show up with confidence. From the first idea to the final post, we bring clarity, creativity and consistency to your online presence.</p></div>
+<div class="about-box"><strong>More than just posting.</strong><p>We combine purposeful planning with creative visuals to help your brand build meaningful connections online.</p><div class="checks"><span>Creative direction</span><span>Consistent content</span><span>Brand-first thinking</span><span>Clear strategy</span></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Services that help you rise.</h2><p>Everything your brand needs to look polished, sound clear and stay connected.</p></div>
+<div class="services">
+<div class="service"><div class="num">01</div><h3>Social Media Management</h3><p>Thoughtful planning, scheduling and day-to-day account management.</p></div>
+<div class="service"><div class="num">02</div><h3>Content Creation</h3><p>On-brand posts, stories and creative concepts that catch attention.</p></div>
+<div class="service"><div class="num">03</div><h3>Reels & Video Editing</h3><p>Short-form videos edited to keep your audience watching.</p></div>
+<div class="service"><div class="num">04</div><h3>Graphic Design</h3><p>Beautiful, consistent visuals for your social platforms.</p></div>
+<div class="service"><div class="num">05</div><h3>Social Media Strategy</h3><p>A clear content direction built around your brand and goals.</p></div>
+<div class="service"><div class="num">06</div><h3>Brand Identity</h3><p>A cohesive look and feel that makes your business recognizable.</p></div>
+</div></div></section>
+<section class="about" id="why"><div class="wrap about-grid"><div><div class="eyebrow">Why Elevate Social</div><h2>Your vision, with a stronger online voice.</h2><p>We believe every brand has a story worth sharing. Our approach keeps your content intentional, your visuals cohesive and your message focused.</p></div><div><div class="checks"><span>Personalized approach</span><span>Fresh creative ideas</span><span>Consistent brand voice</span><span>Organized content planning</span><span>Detail-focused design</span><span>Collaborative process</span></div></div></div></section>
+<section id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">A glimpse of our creativity</div><h2>Made to make an impression.</h2><p>Sample creative directions — replace these with your real client projects as your portfolio grows.</p></div>
+<div class="portfolio-grid">
+<div class="work"><small>01 / Lifestyle</small><strong>Everyday, elevated.</strong><span>FEED DESIGN CONCEPT</span></div>
+<div class="work"><small>02 / Beauty</small><strong>Beauty in every detail.</strong><span>BRAND CAMPAIGN CONCEPT</span></div>
+<div class="work"><small>03 / Café</small><strong>A little taste of lovely.</strong><span>CONTENT DIRECTION</span></div>
+<div class="work"><small>04 / Studio</small><strong>Make room for bold ideas.</strong><span>BRAND IDENTITY CONCEPT</span></div>
+<div class="work"><small>05 / Fashion</small><strong>Style that speaks.</strong><span>SOCIAL POST CONCEPT</span></div>
+<div class="work"><small>06 / Wellness</small><strong>Find your feel-good.</strong><span>STORY DESIGN CONCEPT</span></div>
+</div></div></section>
+<section id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">How we work</div><h2>Simple steps. Thoughtful results.</h2></div>
+<div class="steps"><div class="step"><b>01</b><h3>Discover</h3><p>We learn about your business, audience, goals and brand personality.</p></div><div class="step"><b>02</b><h3>Create</h3><p>We shape a content direction and create visuals that feel true to your brand.</p></div><div class="step"><b>03</b><h3>Elevate</h3><p>We help you stay consistent, review what works and keep improving.</p></div></div></div></section>
+<section class="cta" id="contact"><div class="wrap"><div class="eyebrow">Ready when you are</div><h2>Let's make your brand the one people remember.</h2><p>Tell us a little about your business and what you'd love to achieve.</p><p>Email: <a href="mailto:rameenyasir326@gmail.com">rameenyasir326@gmail.com</a></p><a class="btn" href="mailto:rameenyasir326@gmail.com?subject=Let's%20work%20together">LET'S WORK TOGETHER</a></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><a class="logo" href="#home">ELEVATE SOCIAL<span>CREATIVE • STRATEGY • GROWTH</span></a><p>Helping brands show up beautifully and confidently in the social world.</p></div><div class="footlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></div></div><div class="copyright">© 2026 ELEVATE SOCIAL. All rights reserved. <span style="float:right">Karachi, Pakistan</span></div></div></footer>
+</body></html>
